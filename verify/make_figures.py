@@ -122,8 +122,8 @@ def make_fig1():
     ax2.set_xlim(0.0, 1 / 3)
     ax2.set_ylim(0.48, 0.96)
     ax2.set_xlabel(r"Smallest posterior weight $w_2 \in [0, 1/3]$")
-    ax2.set_ylabel(r"Dual third-state value")
-    ax2.set_title("(b) Exact Lemma 2 third-state envelope across $[0, 1/3]$", fontsize=10, fontweight="bold")
+    ax2.set_ylabel(r"Auxiliary third-state majorant")
+    ax2.set_title("(b) Lemma 3 third-state majorant across $[0, 1/3]$", fontsize=10, fontweight="bold")
     ax2.legend(loc="lower right", fontsize=7.8, frameon=True)
     ax2.grid(alpha=0.25, lw=0.6)
 
@@ -163,7 +163,7 @@ def make_fig2():
 
     ax1.text(-1.62, 0.48, r"$\mathrm{LOCC}$", ha="center", va="center", fontsize=10, fontweight="bold", color="#1b4f72")
     ax1.text(1.62, 0.48, r"$\mathrm{SI}$", ha="center", va="center", fontsize=10, fontweight="bold", color="#9a7d0a")
-    ax1.text(0.0, -0.50, r"$\mathrm{LICC} \subseteq \overline{\mathrm{LICC}}$", ha="center", va="center",
+    ax1.text(0.0, -0.50, r"$\mathrm{LICC}$", ha="center", va="center",
              fontsize=9.2, fontweight="bold", color="#145a32")
 
     # Mark witnesses in the non-empty crossed region (LOCC cap SI) \ overline{LICC}

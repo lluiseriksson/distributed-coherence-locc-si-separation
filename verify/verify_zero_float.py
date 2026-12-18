@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
 Exact zero-float rational/integer verifier (AST audit = (0, 0, 0)) for:
-  "Strict Separation of Separable Incoherent Local Operations from Local
-   Incoherent Operations and Classical Communication in All Nontrivial
-   Bipartite Dimensions" (Lluis Eriksson)
+  "LOCC-Implementable Separable Incoherent Channels Beyond Local Incoherent
+   Operations and Classical Communication" (Lluis Eriksson)
 
 Coverage (exact algebraic & rational certificates):
   1. AST self-audit: verifies 0 float literals, 0 float() calls, 0 forbidden

@@ -1,0 +1,11 @@
+name = "DistributedCoherenceSep"
+version = "0.1.0"
+defaultTargets = ["DistributedCoherenceSep", "AuditAxioms"]
+
+[[lean_lib]]
+name = "DistributedCoherenceSep"
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "AuditAxioms"
+moreLeanArgs = ["-DwarningAsError=true"]
